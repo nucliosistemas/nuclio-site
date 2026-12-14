@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/demo",
+      "destination": "https://wa.me/5551994154113?text=Oi%21%20Vim%20pelo%20Instagram%20e%20quero%20ver%20uma%20demonstra%C3%A7%C3%A3o%20da%20Nuclio.",
+      "permanent": false
+    }
+  ]
+}
