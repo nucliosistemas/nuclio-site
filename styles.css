@@ -182,3 +182,9 @@ section[id] { scroll-margin-top: 84px; }
   .pilar, .card, .card .produto-nome .mark, .card-proximo .mais { transition: none; }
   .pilar:hover, .card:hover, .card:hover .produto-nome .mark, .card-proximo:hover .mais { transform: none; }
 }
+
+/* no celular, cada link do rodapé tem 44 px de altura pra tocar (mesmo padrão das páginas do Auto e do Onco) */
+@media (pointer: coarse) {
+  .rodape-contatos { gap: 0; }
+  .rodape-contatos a { display: block; padding: 12px 0; line-height: 20px; }
+}
