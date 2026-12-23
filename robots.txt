@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nucliosistemas.com.br/sitemap.xml
