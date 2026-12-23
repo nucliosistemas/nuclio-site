@@ -24,6 +24,8 @@
 <link rel="stylesheet" href="/styles.css">
 <script>document.documentElement.classList.add("js")</script>
 <script src="/script.js" defer></script>
+<!-- Medidor da Nuclio: conta visitas e cliques sem cookie e sem identificar ninguém. -->
+<script defer src="https://painel.nucliosistemas.com.br/medir.js" data-site="nuclio"></script>
 </head>
 <body>
 
@@ -47,7 +49,7 @@
     <a href="#sistemas">Sistemas</a>
     <a href="#como-trabalhamos">Como a gente trabalha</a>
   </nav>
-  <a class="btn btn-laranja btn-topo" href="#contato">Fale com a gente</a>
+  <a class="btn btn-laranja btn-topo" data-clique="contato-topo" href="#contato">Fale com a gente</a>
 </header>
 </div>
 
@@ -65,8 +67,8 @@
       <h1>Seu negócio tem um sistema <span class="destaque">feito pra ele.</span></h1>
       <p>A Nuclio cria sistemas de gestão completos, cada um pensado do zero pra um tipo de negócio. Com tudo que a equipe, o dono e o cliente precisam, e com a marca da sua empresa.</p>
       <div class="botoes">
-        <a class="btn btn-laranja" href="#sistemas">Conheça nossos sistemas</a>
-        <a class="btn btn-contorno" href="#como-trabalhamos">Como a gente trabalha</a>
+        <a class="btn btn-laranja" data-clique="ver-sistemas" href="#sistemas">Conheça nossos sistemas</a>
+        <a class="btn btn-contorno" data-clique="como-trabalhamos" href="#como-trabalhamos">Como a gente trabalha</a>
       </div>
     </div>
    </div>
@@ -92,7 +94,7 @@
         <div class="produto-nome"><svg class="mark" width="28" height="28" style="color:#FF6A2B" aria-hidden="true"><use href="#nuclio"/></svg>nuclio <em>onco</em></div>
         <h3>Gestão completa pra clínicas oncológicas.</h3>
         <p>Prescrição com cálculo de dose, farmácia, agenda da sala de infusão, estoque por lote e faturamento TISS, num sistema só. Teste grátis por 30 dias.</p>
-        <a class="btn btn-laranja btn-sm" href="https://onco.nucliosistemas.com.br/planos">Conhecer o Nuclio Onco →</a>
+        <a class="btn btn-laranja btn-sm" data-clique="abrir-onco" href="https://onco.nucliosistemas.com.br/planos">Conhecer o Nuclio Onco →</a>
       </article>
       <article class="card card-auto revelar">
         <div class="produto">
@@ -100,7 +102,7 @@
         </div>
         <h3>Do pátio à entrega, cada carro sob controle.</h3>
         <p>O sistema completo pra revendas de veículos: custo real e margem de cada carro, leads, financiamento e documentação.</p>
-        <a class="btn btn-escuro btn-sm" href="https://auto.nucliosistemas.com.br/planos">Conhecer o Nuclio Auto →</a>
+        <a class="btn btn-escuro btn-sm" data-clique="abrir-auto" href="https://auto.nucliosistemas.com.br/planos">Conhecer o Nuclio Auto →</a>
       </article>
       <a class="card card-proximo revelar" href="https://wa.me/5551994154113?text=Oi!%20Tenho%20uma%20ideia%20de%20nicho%20pra%20Nuclio.">
         <svg class="mais" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
@@ -126,8 +128,8 @@
       <h2 class="titulo-xl revelar">Vamos conversar sobre o seu negócio?</h2>
       <div>
         <!-- WHATSAPP: mesmo número aqui -->
-        <a class="btn btn-escuro" href="https://wa.me/5551994154113?text=Oi!%20Vim%20pelo%20site%20da%20Nuclio.">Chamar no WhatsApp</a>
-        <a class="btn btn-contorno-escuro" href="https://instagram.com/nucliosistemas">@nucliosistemas</a>
+        <a class="btn btn-escuro" data-clique="whatsapp-final" href="https://wa.me/5551994154113?text=Oi!%20Vim%20pelo%20site%20da%20Nuclio.">Chamar no WhatsApp</a>
+        <a class="btn btn-contorno-escuro" data-clique="instagram-final" href="https://instagram.com/nucliosistemas">@nucliosistemas</a>
       </div>
     </div>
   </section>
@@ -140,6 +142,7 @@
       <span>nuclio</span>
     </a>
     <span>Sistemas de gestão feitos pra cada nicho.</span>
+    <small>Contamos visitas e cliques sem cookie e sem identificar ninguém.</small>
   </div>
   <div class="rodape-contatos">
     <a href="https://wa.me/5551994154113?text=Oi!%20Vim%20pelo%20site%20da%20Nuclio.">WhatsApp (51) 99415-4113</a>
