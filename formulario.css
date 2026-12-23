@@ -1,0 +1,41 @@
+/* Formulário "Quero uma demonstração". Este arquivo e o formulario.js são iguais nos três sites da Nuclio: mudou um, copie nos outros. */
+.demo { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 48px 80px; padding-top: 88px; padding-bottom: 88px; }
+.demo-texto { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
+.demo-texto h2 { text-wrap: balance; }
+.demo-texto p { max-width: 44ch; font-size: 19px; line-height: 1.55; }
+.demo-cartao { flex: 1 1 440px; min-width: 0; box-sizing: border-box; padding: 36px; border-radius: 24px; background: #fff; color: #15171C; line-height: 1.5; }
+.demo-form { display: flex; flex-direction: column; gap: 20px; }
+.demo-campo { display: flex; flex-direction: column; gap: 8px; margin: 0; padding: 0; border: 0; min-width: 0; }
+.demo-campo > label, .demo-campo legend { padding: 0; font-weight: 600; font-size: 15px; }
+.demo-campo legend { margin-bottom: 8px; }
+.demo-campo input[type="text"], .demo-campo input[type="tel"] { box-sizing: border-box; width: 100%; min-height: 52px; padding: 0 16px; border: 1px solid #8A8D95; border-radius: 12px; background: #fff; color: #15171C; font: 400 16px Inter, system-ui, sans-serif; }
+.demo-campo input::placeholder { color: #6B6E76; opacity: 1; }
+.demo-campo input[aria-invalid="true"] { border: 2px solid #C2470F; }
+.demo-tipos { display: flex; flex-wrap: wrap; gap: 8px; }
+.demo-tipos label { position: relative; display: inline-flex; }
+.demo-tipos input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.demo-tipos span { display: inline-flex; align-items: center; min-height: 44px; box-sizing: border-box; padding: 0 16px; border: 1px solid #8A8D95; border-radius: 999px; font-weight: 500; font-size: 15px; white-space: nowrap; }
+.demo-tipos input:checked + span { background: #15171C; border-color: #15171C; color: #fff; }
+.demo-botao { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-height: 52px; padding: 0 24px; border: 1.5px solid transparent; border-radius: 999px; font: 700 16px Manrope, system-ui, sans-serif; white-space: nowrap; text-decoration: none; cursor: pointer; }
+.demo-enviar { background: #FF6A2B; color: #15171C; }
+.demo-enviar:disabled { opacity: .6; cursor: default; }
+.demo-escuro { background: #15171C; color: #fff; }
+.demo-contorno { border-color: #15171C; color: #15171C; }
+.demo-cartao input:focus-visible, .demo-tipos input:focus-visible + span, .demo-botao:focus-visible { outline: 3px solid #15171C; outline-offset: 2px; }
+.demo-erro { color: #C2470F; font-weight: 600; }
+.demo-erro a { color: inherit; white-space: nowrap; }
+.demo-nota { color: #4A4D55; font-size: 14px; }
+.demo-nota a { color: #15171C; white-space: nowrap; }
+.demo-pronto { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
+.demo-pronto h3 { font: 800 30px/1.12 Manrope, system-ui, sans-serif; letter-spacing: -.03em; }
+.demo-pronto h3:focus { outline: none; }
+.demo-pronto p { color: #4A4D55; font-size: 17px; }
+.demo-assunto { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.demo [hidden] { display: none; }
+@media (max-width: 768px) {
+  .demo { gap: 32px; padding-top: 56px; padding-bottom: 56px; }
+  .demo-texto, .demo-cartao { flex-basis: 100%; }
+  .demo-texto p { font-size: 17px; }
+  .demo-cartao { padding: 24px; }
+}
+@media (max-width: 360px) { .demo-cartao { padding: 20px 16px; } }

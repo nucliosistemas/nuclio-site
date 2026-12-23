@@ -22,8 +22,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;700;800&display=swap">
 <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/formulario.css">
 <script>document.documentElement.classList.add("js")</script>
 <script src="/script.js" defer></script>
+<script src="/formulario.js" defer></script>
 <!-- Medidor da Nuclio: conta visitas e cliques sem cookie e sem identificar ninguém. -->
 <script defer src="https://painel.nucliosistemas.com.br/medir.js" data-site="nuclio"></script>
 </head>
@@ -49,7 +51,7 @@
     <a href="#sistemas">Sistemas</a>
     <a href="#como-trabalhamos">Como a gente trabalha</a>
   </nav>
-  <a class="btn btn-laranja btn-topo" data-clique="contato-topo" href="#contato">Fale com a gente</a>
+  <a class="btn btn-laranja btn-topo" data-clique="demonstracao-topo" href="#contato" aria-label="Quero uma demonstração"><span class="topo-longo">Quero uma demonstração</span><span class="topo-curto">Demonstração</span></a>
 </header>
 </div>
 
@@ -124,15 +126,35 @@
   </section>
 
   <section id="contato" class="laranja">
-    <div class="wrap contato">
-      <h2 class="titulo-xl revelar">Vamos conversar sobre o seu negócio?</h2>
-      <div>
-        <!-- WHATSAPP: mesmo número aqui -->
-        <a class="btn btn-escuro" data-clique="whatsapp-final" href="https://wa.me/5551994154113?text=Oi!%20Vim%20pelo%20site%20da%20Nuclio.">Chamar no WhatsApp</a>
-        <a class="btn btn-contorno-escuro" data-clique="instagram-final" href="https://instagram.com/nucliosistemas">@nucliosistemas</a>
+  <div class="wrap demo">
+    <div class="demo-texto">
+      <h2 class="titulo-xl revelar">Quer ver o sistema funcionando?</h2>
+      <p class="revelar">Deixe o seu contato e a gente te mostra o sistema do seu negócio numa demonstração.</p>
+      <a class="demo-botao demo-contorno" data-clique="whatsapp-final" href="https://wa.me/5551994154113?text=Oi!%20Vim%20pelo%20site%20da%20Nuclio." target="_blank" rel="noopener">Prefiro chamar no WhatsApp</a>
+    </div>
+    <div class="demo-cartao">
+      <form class="demo-form" data-site="nuclio" action="https://painel.nucliosistemas.com.br/api/lead" method="post" novalidate>
+        <div class="demo-campo"><label for="demo-nome">Seu nome</label><input id="demo-nome" name="nome" type="text" autocomplete="name" maxlength="80" placeholder="Como a gente te chama" required></div>
+        <div class="demo-campo"><label for="demo-whatsapp">WhatsApp com DDD</label><input id="demo-whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" maxlength="25" placeholder="(00) 00000-0000" required></div>
+        <div class="demo-campo"><label for="demo-empresa">Nome da empresa</label><input id="demo-empresa" name="empresa" type="text" autocomplete="organization" maxlength="100" placeholder="O nome da sua empresa" required></div>
+        <fieldset class="demo-campo"><legend>Tipo de negócio</legend><div class="demo-tipos">
+          <label><input type="radio" name="tipo" value="auto"><span>Revenda de veículos</span></label>
+          <label><input type="radio" name="tipo" value="onco"><span>Clínica oncológica</span></label>
+          <label><input type="radio" name="tipo" value="outro"><span>Outro</span></label>
+        </div></fieldset>
+        <div class="demo-assunto" aria-hidden="true"><label>Deixe em branco<input name="assunto" type="text" tabindex="-1" autocomplete="off"></label></div>
+        <p class="demo-erro" role="alert" hidden></p>
+        <button class="demo-botao demo-enviar" type="submit" data-clique="pedir-demonstracao" disabled>Quero uma demonstração</button>
+        <p class="demo-nota">Usamos seus dados só pra falar com você sobre o sistema. <a href="/privacidade">Política de privacidade</a></p>
+      </form>
+      <div class="demo-pronto" hidden>
+        <h3 tabindex="-1">Recebemos o seu pedido.</h3>
+        <p>A gente te chama no WhatsApp que você deixou pra combinar a demonstração.</p>
+        <a class="demo-botao demo-escuro" data-clique="whatsapp-depois-do-pedido" href="https://wa.me/5551994154113?text=Oi!%20Vim%20pelo%20site%20da%20Nuclio." target="_blank" rel="noopener">Falar agora no WhatsApp</a>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 </main>
 
 <footer class="wrap rodape">
@@ -148,7 +170,7 @@
     <a href="https://wa.me/5551994154113?text=Oi!%20Vim%20pelo%20site%20da%20Nuclio.">WhatsApp (51) 99415-4113</a>
     <a href="mailto:contato@nucliosistemas.com.br">contato@nucliosistemas.com.br</a>
     <a href="https://instagram.com/nucliosistemas">@nucliosistemas</a>
-    <small>© 2026 Nuclio Sistemas</small>
+    <small>© 2026 Nuclio Sistemas · <a href="/privacidade" style="display:inline">Privacidade</a></small>
   </div>
 </footer>
 
