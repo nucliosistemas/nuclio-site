@@ -75,7 +75,7 @@ h1, h2, h3, p { margin: 0; }
 
 .sistemas-topo { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; }
 .sistemas-topo p { max-width: 420px; font-size: 16px; line-height: 1.55; color: var(--cinza); }
-.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
 .card { border-radius: 24px; padding: 36px; display: flex; flex-direction: column; gap: 18px; min-height: 320px; }
 .card h3 { font: 800 28px/1.15 var(--display); letter-spacing: -0.02em; }
 .card p { font-size: 15px; line-height: 1.55; }
@@ -84,6 +84,15 @@ a.card { color: inherit; text-decoration: none; }
 .card-onco { background: var(--grafite-2); }
 .card-onco p { color: var(--cinza-claro); }
 .card-auto { background: var(--laranja); color: var(--grafite); }
+/* Nuclio Auto: cartão de ponta a ponta, com a tela do sistema */
+.card-largo { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 40px; align-items: center; }
+.card-texto { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
+.card-texto h3 { font-size: 34px; }
+.card-texto p { font-size: 16px; }
+.card .card-texto .btn { margin-top: 6px; }
+.card-tela { margin: 0; }
+.card-tela img { display: block; width: 100%; height: auto; border-radius: 14px; }
+.card-tela figcaption { margin-top: 10px; font-size: 13px; }
 .card-proximo { border: 1.5px dashed var(--chumbo); justify-content: center; gap: 14px; }
 .card-proximo .mais { display: block; color: var(--chumbo); }
 .card-proximo h3 { font-size: 24px; }
@@ -125,7 +134,11 @@ a.card { color: inherit; text-decoration: none; }
   .hero p { font-size: 18px; }
   .botoes .btn { flex: 1 1 100%; text-align: center; }
   .secao { padding-top: 80px; padding-bottom: 80px; }
+  .cards { grid-template-columns: minmax(0, 1fr); }
   .card { padding: 28px; min-height: 0; }
+  .card-largo { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .card-texto h3 { font-size: 28px; }
+  .card-tela img { aspect-ratio: 780 / 900; object-fit: cover; object-position: top; }
   .contato { padding-top: 72px; padding-bottom: 72px; }
 }
 
