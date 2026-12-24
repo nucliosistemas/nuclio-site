@@ -18,6 +18,6 @@
     entradas.forEach(function (e) {
       if (e.isIntersecting) { e.target.classList.add("visivel"); obs.unobserve(e.target); }
     });
-  }, { rootMargin: "0px 0px -10% 0px", threshold: 0.12 });
+  }, { rootMargin: "0px 0px 15% 0px" });
   blocos.forEach(function (el) { obs.observe(el); });
 })();

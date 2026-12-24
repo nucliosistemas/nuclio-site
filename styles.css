@@ -47,7 +47,7 @@ h1, h2, h3, p { margin: 0; }
 .hero-mark { position: absolute; right: -180px; top: 10px; width: 620px; height: 620px; opacity: .95; pointer-events: none; }
 .hero-texto { position: relative; max-width: 760px; display: flex; flex-direction: column; gap: 28px; }
 .hero h1 { font: 800 clamp(40px, 5.5vw, 72px)/1.04 var(--display); letter-spacing: -0.033em; }
-.hero p { max-width: 560px; font-size: 20px; line-height: 1.55; color: var(--cinza-claro); }
+.hero p { max-width: 560px; text-wrap: pretty; font-size: 20px; line-height: 1.55; color: var(--cinza-claro); }
 .botoes { display: flex; flex-wrap: wrap; gap: 12px; }
 .destaque { color: var(--laranja); }
 
@@ -84,6 +84,17 @@ a.card { color: inherit; text-decoration: none; }
 .card-onco { background: var(--grafite-2); }
 .card-onco p { color: var(--cinza-claro); }
 .card-auto { background: var(--laranja); color: var(--grafite); }
+/* Nuclio Onco: faixa baixa, embaixo do Auto */
+.card-faixa { grid-column: 1 / -1; min-height: 0; flex-direction: row; align-items: center; justify-content: space-between; gap: 32px; padding: 28px 36px; }
+.card-faixa .produto-nome { font-size: 22px; }
+.card-faixa p { margin-top: 10px; max-width: 620px; }
+.card-faixa .btn { margin: 0; align-self: center; flex-shrink: 0; }
+/* preço e botões do Auto */
+.card-preco { display: flex; flex-direction: column; gap: 4px; }
+.card-preco b { font: 800 22px/1.2 var(--display); letter-spacing: -0.02em; }
+.card-texto small { font-size: 13px; line-height: 1.45; }
+.card-acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.card-link { font-weight: 600; font-size: 15px; padding: 12px 0; }
 /* Nuclio Auto: cartão de ponta a ponta, com a tela do sistema */
 .card-largo { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 40px; align-items: center; }
 .card-texto { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
@@ -137,6 +148,8 @@ a.card { color: inherit; text-decoration: none; }
   .cards { grid-template-columns: minmax(0, 1fr); }
   .card { padding: 28px; min-height: 0; }
   .card-largo { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .card-faixa { flex-direction: column; align-items: flex-start; gap: 20px; }
+  .card-faixa .btn { align-self: flex-start; }
   .card-texto h3 { font-size: 28px; }
   .card-tela img { aspect-ratio: 780 / 900; object-fit: cover; object-position: top; }
   .contato { padding-top: 72px; padding-bottom: 72px; }
